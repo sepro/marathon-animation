@@ -1,0 +1,6 @@
+gpxpy>=1.6
+numpy>=1.26
+matplotlib>=3.8
+contextily>=1.5
+pyproj>=3.6
+pillow>=10.0
