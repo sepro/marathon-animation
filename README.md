@@ -73,10 +73,10 @@ With the supplied `LIVE3_anonymised.json` this keeps roughly 2 633 of 3 260 rows
 
 The raw `LIVE3.json` scraped from the live-results widget contains runner
 names and bib numbers and is therefore *not* committed to the repository
-(see `.gitignore`). The repo ships `LIVE3_anonymised.json` instead: names
-are replaced with `Runner N` and bibs are renumbered sequentially. All
-split/finish times, nationality flags, gender and age-category fields are
-retained unchanged so the visualisation is identical.
+(see `.gitignore`). The repo ships `LIVE3_anonymised.json` instead: each runner's name is
+replaced with `Runner <bib>`. Bib numbers, split/finish times, nationality
+flags, gender and age-category fields are retained unchanged so the
+visualisation is identical.
 
 ### Colour design
 

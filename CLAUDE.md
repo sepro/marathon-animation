@@ -49,4 +49,4 @@ There is currently no test suite. The project is a single-execution CLI tool.
 
 ## Data handling (GDPR)
 
-The raw `LIVE3.json` scraped from the organiser's live-results widget contains participant names and is git-ignored (`data/**/LIVE3.json`). The committed `LIVE3_anonymised.json` replaces names with `Runner N` and renumbers bibs sequentially; all split/finish times, nationality flags, gender and age category are preserved unchanged. Always point the CLI at the anonymised file and never commit the raw version.
+The raw `LIVE3.json` scraped from the organiser's live-results widget contains participant names and is git-ignored (`data/**/LIVE3.json`). The committed `LIVE3_anonymised.json` replaces each runner's name with `Runner <bib>`; bib numbers, split/finish times, nationality flags, gender and age category are preserved unchanged. Always point the CLI at the anonymised file and never commit the raw version.
